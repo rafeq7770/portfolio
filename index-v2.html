@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رفيق · فيديو للمحلات والمطاعم من صور مكانك</title>
+<meta name="description" content="فيديو عمودي جاهز للنشر لمحلك أو مطعمك أو صالونك، بيتعمل من صور المكان نفسه — من غير كاميرا ومن غير زيارة. من ٦٠٠ جنيه.">
+<meta name="theme-color" content="#0b0a0b">
+<link rel="canonical" href="https://rafeq7770.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rafeq7770.github.io/portfolio/">
+<meta property="og:title" content="رفيق · فيديو لمحلك جاهز للنشر">
+<meta property="og:description" content="من صور مكانك لفيديو عمودي جاهز للريلز والستوري، بتعليق صوتي عربي. من ٦٠٠ جنيه.">
+<meta property="og:image" content="https://rafeq7770.github.io/portfolio/og.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0a0b'/%3E%3Cpath d='M26 16v32M38 16v32' stroke='%23e3b478' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0a0b; --panel:#141213; --panel2:#1b1819;
+  --ink:#f6f0e9; --muted:#a79f9d; --line:rgba(255,255,255,.09);
+  --gold:#e3b478; --wa:#25d366;
+  --head:'Alexandria',system-ui,sans-serif;
+  --body:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--body); font-size:16px; line-height:1.75;
+  padding-bottom:96px;
+}
+body::before{
+  content:""; position:fixed; inset:0 0 auto 0; height:420px; pointer-events:none; z-index:0;
+  background:radial-gradient(120% 100% at 50% 0%, rgba(227,180,120,.10) 0%, rgba(227,180,120,0) 65%);
+}
+.wrap{position:relative; z-index:1; max-width:1000px; margin:0 auto; padding:0 18px}
+a{color:inherit}
+img,video{display:block; max-width:100%}
+
+/* ---------- brand ---------- */
+.brand{display:flex; align-items:center; gap:10px; padding:22px 0 0}
+.brand .mark{
+  font-family:var(--head); font-weight:800; font-size:20px; letter-spacing:-.02em;
+  display:inline-flex; align-items:center; gap:9px;
+}
+.brand .mark::before{
+  content:""; width:26px; height:26px; border-radius:8px;
+  background:linear-gradient(145deg,#e3b478,#b8823f);
+  box-shadow:0 4px 14px rgba(227,180,120,.28);
+}
+.brand .tag{color:var(--muted); font-size:12.5px; letter-spacing:.06em; padding-top:3px}
+
+/* ---------- hero ---------- */
+.hero{padding:18px 0 8px}
+h1{
+  font-family:var(--head); font-weight:800; letter-spacing:-.02em;
+  font-size:clamp(27px,7.6vw,44px); line-height:1.28; margin:14px 0 12px;
+}
+h1 em{font-style:normal; color:var(--gold)}
+.lede{color:#d9d2cc; font-size:16.5px; line-height:1.85; margin:0 0 22px; max-width:34em}
+.cta{
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  background:var(--wa); color:#06210f; text-decoration:none;
+  font-family:var(--head); font-weight:700; font-size:17px;
+  padding:16px 22px; border-radius:14px; box-shadow:0 8px 24px rgba(37,211,102,.22);
+}
+.cta:active{transform:translateY(1px)}
+.cta svg{flex:0 0 auto}
+.cta-sub{color:var(--muted); font-size:13px; text-align:center; margin:10px 0 0}
+.facts{
+  list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:0;
+  margin:26px 0 0; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+}
+.facts li{text-align:center; padding:0 6px; border-inline-start:1px solid var(--line)}
+.facts li:first-child{border-inline-start:none}
+.facts b{display:block; font-family:var(--head); font-weight:700; font-size:15px; line-height:1.4}
+.facts span{display:block; color:var(--muted); font-size:11.5px; line-height:1.6; margin-top:2px}
+
+/* ---------- sections ---------- */
+section{padding:46px 0 0}
+.sec-head{margin:0 0 14px}
+h2{
+  font-family:var(--head); font-weight:700; font-size:clamp(21px,5.6vw,28px);
+  letter-spacing:-.01em; margin:0; display:flex; align-items:center; gap:12px;
+}
+h2::before{content:""; width:22px; height:2px; background:var(--gold); border-radius:2px; flex:0 0 auto}
+.sub{color:var(--muted); font-size:14px; line-height:1.8; margin:8px 0 0}
+.note{color:#8f8886; font-size:12.5px; line-height:1.8; margin:16px 0 0}
+
+/* ---------- before / after ---------- */
+.ba{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; align-items:start}
+.ba figure{margin:0}
+.ba .frame{border-radius:16px; overflow:hidden; position:relative; background:#000; border:1px solid var(--line)}
+.ba .frame img,.ba .frame video{width:100%; aspect-ratio:9/16; object-fit:cover}
+.ba figcaption{display:flex; flex-direction:column; gap:2px; padding-top:9px; font-size:12.5px; color:var(--muted)}
+.ba figcaption b{color:var(--ink); font-family:var(--head); font-weight:700; font-size:13px}
+.ba .arrow{
+  grid-column:1/-1; text-align:center; color:var(--gold); font-size:18px; line-height:1;
+  margin:-2px 0 2px;
+}
+
+/* ---------- reel cards ---------- */
+.rail{
+  display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory;
+  margin:16px -18px 0; padding:0 18px 6px; -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.rail::-webkit-scrollbar{display:none}
+.reel{flex:0 0 64vw; max-width:250px; scroll-snap-align:start; margin:0}
+.frame{position:relative; border-radius:16px; overflow:hidden; background:#000; border:1px solid var(--line)}
+.frame video{width:100%; aspect-ratio:9/16; object-fit:cover; background:#000}
+.dur{
+  position:absolute; inset-block-start:9px; inset-inline-start:9px;
+  background:rgba(0,0,0,.55); color:#fff; font-size:11px; line-height:1;
+  padding:5px 8px; border-radius:999px; backdrop-filter:blur(6px);
+}
+.snd{
+  position:absolute; inset-block-end:9px; inset-inline-end:9px;
+  display:inline-flex; align-items:center; gap:6px;
+  background:rgba(12,10,10,.72); color:#fff; border:1px solid rgba(255,255,255,.22);
+  font-family:var(--body); font-size:12px; font-weight:600; line-height:1;
+  padding:8px 11px; border-radius:999px; cursor:pointer; backdrop-filter:blur(8px);
+}
+.snd[aria-pressed="true"]{background:var(--gold); color:#20180c; border-color:transparent}
+.snd svg{width:14px; height:14px; display:block}
+.play{
+  position:absolute; inset:0; display:none; place-items:center; border:0; cursor:pointer;
+  background:rgba(0,0,0,.28); color:#fff;
+}
+.frame.is-paused .play{display:grid}
+.play span{
+  width:52px; height:52px; border-radius:50%; display:grid; place-items:center;
+  background:rgba(0,0,0,.55); border:1px solid rgba(255,255,255,.35); backdrop-filter:blur(6px);
+}
+.bar{position:absolute; inset-block-end:0; inset-inline-start:0; height:2px; width:0; background:var(--gold); opacity:.9}
+figcaption.cap{display:flex; flex-direction:column; gap:1px; padding-top:9px}
+figcaption.cap b{font-family:var(--head); font-weight:700; font-size:13.5px; line-height:1.5}
+figcaption.cap span{color:var(--muted); font-size:12px; line-height:1.6}
+
+/* ---------- salon ---------- */
+.salon-top{display:grid; gap:16px; margin-top:16px}
+.salon-top .reel{max-width:none; flex:none; width:100%}
+@media(min-width:720px){ .salon-top{grid-template-columns:260px 1fr; align-items:start} }
+.shots{display:grid; gap:10px; margin:0}
+.shots h3{font-family:var(--head); font-weight:700; font-size:16px; margin:0 0 2px}
+.shot{
+  display:grid; grid-template-columns:30px 1fr; gap:10px; align-items:start;
+  background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:13px 14px;
+}
+.shot .n{
+  font-family:var(--head); font-weight:700; font-size:12px; color:var(--gold);
+  border:1px solid rgba(227,180,120,.35); border-radius:8px; text-align:center; line-height:26px; height:26px;
+}
+.shot b{display:block; font-size:14.5px; font-weight:600; line-height:1.5}
+.shot span{display:block; color:var(--muted); font-size:12.5px; line-height:1.7}
+
+/* ---------- prices ---------- */
+.svc{
+  border-top:1px solid var(--line); padding:16px 0;
+  display:grid; grid-template-columns:1fr auto; gap:2px 14px; align-items:baseline;
+}
+.svc:first-of-type{border-top:none}
+.svc h3{margin:0; font-size:15.5px; font-weight:600; line-height:1.55}
+.svc .price{
+  color:var(--gold); font-family:var(--head); font-weight:700; font-size:15px;
+  white-space:nowrap; grid-column:2/3; grid-row:1/2;
+}
+.svc p{margin:4px 0 0; color:var(--muted); font-size:13.5px; line-height:1.85; grid-column:1/-1}
+
+/* ---------- steps ---------- */
+.steps{list-style:none; counter-reset:s; margin:16px 0 0; padding:0}
+.steps li{
+  counter-increment:s; position:relative; padding:0 44px 18px 0; margin:0;
+  font-size:15px; line-height:1.7;
+}
+.steps li::before{
+  content:counter(s); position:absolute; inset-inline-start:0; top:0;
+  width:28px; height:28px; border-radius:50%; display:grid; place-items:center;
+  font-family:var(--head); font-size:12.5px; font-weight:700; color:var(--gold);
+  border:1px solid rgba(227,180,120,.4); background:rgba(227,180,120,.07);
+}
+.steps li::after{
+  content:""; position:absolute; inset-inline-start:14px; top:32px; bottom:4px; width:1px; background:var(--line);
+}
+.steps li:last-child::after{display:none}
+.steps b{font-weight:600}
+
+/* ---------- contact ---------- */
+.contact{margin-top:46px; background:linear-gradient(180deg,var(--panel2),var(--panel)); border:1px solid var(--line); border-radius:20px; padding:24px 20px}
+.contact h2{margin-bottom:6px}
+.contact p{color:var(--muted); font-size:14px; margin:8px 0 18px}
+.contact .mail{display:inline-block; margin-top:14px; color:var(--ink); font-size:14px; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.25); padding-bottom:2px}
+.en{color:#6f6a68; font-size:11.5px; line-height:1.9; margin-top:18px; text-align:left}
+
+footer{color:#6f6a68; font-size:12px; line-height:1.9; padding:26px 0 8px; border-top:1px solid var(--line); margin-top:34px}
+footer b{color:#a79f9d; font-weight:600}
+
+/* ---------- sticky ---------- */
+.sticky{
+  position:fixed; z-index:20; inset-inline:12px; inset-block-end:12px;
+  transform:translateY(140%); transition:transform .28s ease; display:block;
+}
+.sticky.on{transform:translateY(0)}
+.sticky a{
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  background:var(--wa); color:#06210f; text-decoration:none; font-family:var(--head);
+  font-weight:700; font-size:16px; padding:15px 18px; border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+
+@media(min-width:720px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .rail{display:grid; grid-template-columns:repeat(3,1fr); overflow:visible; margin-inline:0; padding:0; gap:16px}
+  .reel{max-width:none; width:auto}
+  .ba{gap:16px; max-width:640px}
+  .hero{padding-top:28px}
+  section{padding-top:64px}
+  .contact{padding:34px 32px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .sticky{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand"><span class="mark">رفيق</span><span class="tag">استوديو فيديو</span></div>
+
+  <header class="hero">
+    <h1>فيديو لمحلك جاهز للنشر،<br><em>من صور مكانك</em></h1>
+    <p class="lede">تبعت صور المكان على واتساب، وأرجّعلك فيديو عمودي 1080×1920 بتعليق صوتي عربي وكتابة على الشاشة، جاهز للريلز والستوري. من غير كاميرا ومن غير زيارة.</p>
+    <a class="cta" href="https://wa.me/201213913507?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A.%20%D9%87%D8%A8%D8%B9%D8%AA%D9%84%D9%83%20%D8%B5%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8.">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29"/></svg>
+      ابعت صور محلك على واتساب
+    </a>
+    <p class="cta-sub">رد في نفس اليوم · تسليم في يومين</p>
+
+    <ul class="facts">
+      <li><b>من ٦٠٠ جنيه</b><span>للفيديو الواحد</span></li>
+      <li><b>يومين</b><span>مدة التسليم</span></li>
+      <li><b>عن بُعد</b><span>مصر والخليج</span></li>
+    </ul>
+  </header>
+
+  <section id="ba">
+    <div class="sec-head">
+      <h2>قبل / بعد</h2>
+      <p class="sub">على إيدك صورة من صفحة المكان زي ما هي. وجنبها الفيديو اللي طلع منها.</p>
+    </div>
+    <div class="ba">
+      <figure>
+        <div class="frame"><img src="beforeafter-poster.jpg" alt="صورة من صفحة المكان قبل الشغل" loading="eager" width="1080" height="1920"></div>
+        <figcaption><b>قبل</b><span>صورة من صفحة المكان</span></figcaption>
+      </figure>
+      <figure>
+        <div class="frame" data-reel>
+          <video src="beforeafter.mp4" poster="beforeafter-poster.jpg" muted loop playsinline preload="none" aria-label="الفيديو بعد الشغل"></video>
+          <span class="dur">١٦ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7" class="w1"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12" class="w2"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption><b>بعد</b><span>نفس الصورة، متحركة وبصوت</span></figcaption>
+      </figure>
+      <div class="arrow" aria-hidden="true">←</div>
+    </div>
+    <p class="note">نفس الصور اللي على صفحتك، بس متحركة وبتعليق وكتابة على الشاشة. مفيش تصوير ومفيش زيارة.</p>
+  </section>
+
+  <section id="work">
+    <div class="sec-head">
+      <h2>النماذج</h2>
+      <p class="sub">كل فيديو بيشتغل لوحده من غير صوت. دوس على «صوت» تسمع التعليق.</p>
+    </div>
+    <div class="rail">
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="schatz-sample.mp4" poster="schatz-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج Schatz"></video>
+          <span class="dur">٢٢ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>Schatz — Heliopolis</b><span>كافيه · فيديو من صور المكان</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="rotto.mp4" poster="rotto-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج Rotto"></video>
+          <span class="dur">١٨ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>Rotto — الزمالك</b><span>كافيه · فيديو من صور المكان</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="djorff-palace.mp4" poster="djorff-palace-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج Djorff Palace"></video>
+          <span class="dur">١٢ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>Djorff Palace</b><span>فندق · لقطات من المكان</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="eby.mp4" poster="eby-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج EBY"></video>
+          <span class="dur">٢٠ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>EBY</b><span>مخبوزات · فيديو من صور المكان</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="fokhara.mp4" poster="fokhara-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج Fokhara"></video>
+          <span class="dur">١٤ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>Fokhara</b><span>فخار وهدايا · فيديو من صور المكان</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="bts.mp4" poster="bts-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج خلف الكواليس"></video>
+          <span class="dur">٢٢ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>خلف الكواليس</b><span>٩ لقطات · ٥ سطور تعليق</span></figcaption>
+      </figure>
+    </div>
+    <p class="note">النماذج دي اتعملت من صور منشورة على صفحات الأماكن، من غير اتفاق مع أصحابها، ومفيش عميل دفع فيها. شغلك بيتعمل بنفس الطريقة من صورك.</p>
+  </section>
+
+  <section id="salon">
+    <div class="sec-head">
+      <h2>صالونات</h2>
+      <p class="sub">صالون حلاقة رجالي، اتعمل بنفس الطريقة من صوره المنشورة.</p>
+    </div>
+    <div class="salon-top">
+      <figure class="reel">
+        <div class="frame" data-reel>
+          <video src="thecomb.mp4" poster="thecomb-poster.jpg" muted loop playsinline preload="none" aria-label="نموذج صالون THE COMB"></video>
+          <span class="dur">٢٠ ثانية</span>
+          <button class="snd" type="button" aria-pressed="false" aria-label="تشغيل الصوت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+            <span class="snd-txt">صوت</span>
+          </button>
+          <button class="play" type="button" aria-label="تشغيل الفيديو"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <div class="bar"></div>
+        </div>
+        <figcaption class="cap"><b>THE COMB</b><span>حلاقة رجالي · فيديو من صور المكان</span></figcaption>
+      </figure>
+
+      <div class="shots">
+        <h3>إيه اللي هيطلع لصالونك</h3>
+        <div class="shot"><span class="n">١</span><div><b>المدخل واللافتة</b><span>لقطة من بره بتفتح الفيديو وتعرّف المكان.</span></div></div>
+        <div class="shot"><span class="n">٢</span><div><b>الكراسي والمرايات</b><span>أقرب لقطات لشغلك وللجوّه.</span></div></div>
+        <div class="shot"><span class="n">٣</span><div><b>قبل / بعد</b><span>قصة أو حلاقة تتحرك في ثانيتين.</span></div></div>
+        <p class="note" style="margin-top:4px">الشغل بيتعمل من صور صالونك، أو من فيديو خام لو عندك. مش محتاج حد يجي يصور.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="sec-head">
+      <h2>الأسعار</h2>
+      <p class="sub">السعر بيتحدد على نوع المكان وعدد اللقطات. مفيش مفاجآت بعد الاتفاق.</p>
+    </div>
+
+    <div class="svc">
+      <h3>فيديو واحد — محل أو كافيه أو صالون</h3>
+      <span class="price">٦٠٠ جنيه</span>
+      <p>فيديو واحد من صور محلك أو من فيديو عندك، عمودي 1080×1920 جاهز للريلز والستوري، بتعليق صوتي عربي وكتابة على الشاشة. مش لازم تلتزم بشهر.</p>
+    </div>
+    <div class="svc">
+      <h3>فيديو واحد — مطعم أو فندق أو قاعة</h3>
+      <span class="price">١٠٠٠ جنيه</span>
+      <p>نفس الشغل، للمطاعم والفنادق وقاعات المناسبات: لقطات أكتر وترتيب أطول، عمودي 1080×1920، بتعليق صوتي عربي وكتابة على الشاشة.</p>
+    </div>
+    <div class="svc">
+      <h3>أربعة فيديوهات في الشهر — محل أو كافيه أو صالون</h3>
+      <span class="price">٢٠٠٠ جنيه / شهر</span>
+      <p>أربعة فيديوهات في الشهر، واحد كل أسبوع، بنفس الشكل والمقاس، كل واحد بيتسلّم جاهز للنشر.</p>
+    </div>
+    <div class="svc">
+      <h3>أربعة فيديوهات في الشهر — مطعم أو فندق أو قاعة</h3>
+      <span class="price">٣٥٠٠ جنيه / شهر</span>
+      <p>نفس الباكج الشهري للمطاعم والفنادق والقاعات: أربعة فيديوهات، واحد كل أسبوع، جاهز للنشر.</p>
+    </div>
+    <div class="svc">
+      <h3>مشروع مونتاج عن بُعد — خمسة مقاطع من فيديو واحد</h3>
+      <span class="price">٥٠–١٠٠ دولار</span>
+      <p>عندك فيديو طويل؟ أطلّع منه خمسة مقاطع قصيرة للريلز والتيك توك، كل واحد بهوك وكابشن وتصحيح ألوان. مناسب للشغل مع عملاء بره مصر.</p>
+    </div>
+    <div class="svc">
+      <h3>تصاميم سوشيال</h3>
+      <span class="price">حسب الطلب</span>
+      <p>بوستات وأغلفة وصورة بروفايل بمقاسات كل منصة، من صورك أو من صور المكان. كلّمني وبقولك السعر قبل ما نبدأ.</p>
+    </div>
+
+    <p class="note">الأسعار بالجنيه المصري للشغل جوه مصر. للخليج: ٣٥٠ درهم للفيديو. ومشاريع المونتاج عن بُعد بالدولار. مفيش تجديد تلقائي لأي باكج شهري.</p>
+  </section>
+
+  <section id="how">
+    <div class="sec-head">
+      <h2>طريقة الشغل</h2>
+    </div>
+    <ol class="steps">
+      <li>تبعتلي <b>صور المكان أو الفيديو الخام</b> على واتساب.</li>
+      <li>أرد عليك <b>بعرض مكتوب</b>: السعر، المدة، والشكل اللي هيمشي.</li>
+      <li>تشوف <b>النسخة الأولى</b> وتطلب تعديلاتك.</li>
+      <li>تستلم <b>الملفات جاهزة للنشر</b> بمقاساتها.</li>
+    </ol>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>التواصل</h2>
+    <p>أسرع طريقة واتساب. ابعت صور المكان وأنا أرد عليك في نفس اليوم.</p>
+    <a class="cta" href="https://wa.me/201213913507?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A.%20%D9%87%D8%A8%D8%B9%D8%AA%D9%84%D9%83%20%D8%B5%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8.">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29"/></svg>
+      واتساب 01213913507
+    </a>
+    <a class="mail" href="mailto:rafeq269@gmail.com">rafeq269@gmail.com</a>
+    <p class="en" dir="ltr">Remote video editing for restaurants, cafés, hotels and salons · Cairo, Egypt · WhatsApp +20 121 391 3507 · rafeq269@gmail.com</p>
+  </div>
+
+  <footer>
+    <b>رفيق</b> · استوديو فيديو — القاهرة · 01213913507<br>
+    آخر تحديث ٢٧ ديسمبر ٢٠٢٦
+  </footer>
+</div>
+
+<div class="sticky" id="sticky">
+  <a href="https://wa.me/201213913507?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A.%20%D9%87%D8%A8%D8%B9%D8%AA%D9%84%D9%83%20%D8%B5%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8.">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29"/></svg>
+    ابعت صور محلك على واتساب
+  </a>
+</div>
+
+<script>
+(function(){
+  var frames = [].slice.call(document.querySelectorAll('[data-reel]'));
+  var reels = frames.map(function(f){
+    return {
+      frame: f,
+      video: f.querySelector('video'),
+      snd: f.querySelector('.snd'),
+      txt: f.querySelector('.snd-txt'),
+      play: f.querySelector('.play'),
+      bar: f.querySelector('.bar')
+    };
+  });
+
+  function setMuted(r, muted){
+    r.video.muted = muted;
+    r.snd.setAttribute('aria-pressed', muted ? 'false' : 'true');
+    r.txt.textContent = muted ? 'صوت' : 'كتم';
+  }
+
+  function pauseOthers(except){
+    reels.forEach(function(r){
+      if(r !== except){ r.video.pause(); setMuted(r, true); }
+    });
+  }
+
+  reels.forEach(function(r){
+    // try to start muted autoplay; show a play overlay if the browser refuses
+    var p = r.video.play();
+    if(p && p.catch){ p.catch(function(){ r.frame.classList.add('is-paused'); }); }
+    r.video.addEventListener('playing', function(){ r.frame.classList.remove('is-paused'); });
+    r.video.addEventListener('pause', function(){ if(r.video.currentTime === 0 || r.video.ended) r.frame.classList.add('is-paused'); });
+
+    r.snd.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var willUnmute = r.video.muted;
+      if(willUnmute){ pauseOthers(r); setMuted(r, false); }
+      else { setMuted(r, true); }
+      var q = r.video.play(); if(q && q.catch) q.catch(function(){});
+    });
+
+    r.play.addEventListener('click', function(){
+      var q = r.video.play(); if(q && q.catch) q.catch(function(){});
+    });
+
+    r.frame.addEventListener('click', function(e){
+      if(e.target.closest('.snd') || e.target.closest('.play')) return;
+      if(r.video.paused){ var q = r.video.play(); if(q && q.catch) q.catch(function(){}); }
+      else { r.video.pause(); }
+    });
+
+    r.video.addEventListener('timeupdate', function(){
+      if(r.video.duration){ r.bar.style.width = (r.video.currentTime / r.video.duration * 100) + '%'; }
+    });
+  });
+
+  // play only what is on screen
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var r = reels.filter(function(x){ return x.frame === en.target; })[0];
+        if(!r) return;
+        if(en.isIntersecting){ if(!r.video.muted){ /* keep */ } var q = r.video.play(); if(q && q.catch) q.catch(function(){}); }
+        else { r.video.pause(); }
+      });
+    }, {threshold: 0.45});
+    frames.forEach(function(f){ io.observe(f); });
+  }
+
+  // sticky CTA after the hero
+  var sticky = document.getElementById('sticky');
+  function onScroll(){
+    if(window.scrollY > 380){ sticky.classList.add('on'); } else { sticky.classList.remove('on'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
